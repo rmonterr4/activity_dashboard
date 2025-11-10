@@ -1,0 +1,41 @@
+Primeras 10 filas del dataset:
+
+ Year   Term  Applications  Admitted  Enrolled  Retention Rate (%)  Student Satisfaction (%)  Engineering Enrolled  Business Enrolled  Arts Enrolled  Science Enrolled
+ 2015 Spring          2500      1500       600                  85                        78                   200                150            125               125
+ 2015   Fall          2500      1500       600                  85                        78                   200                150            125               125
+ 2016 Spring          2600      1550       625                  86                        79                   210                160            130               125
+ 2016   Fall          2600      1550       625                  86                        79                   210                160            130               125
+ 2017 Spring          2700      1600       650                  87                        80                   225                165            135               125
+ 2017   Fall          2700      1600       650                  87                        80                   225                165            135               125
+ 2018 Spring          2800      1650       675                  86                        82                   235                175            140               125
+ 2018   Fall          2800      1650       675                  86                        82                   235                175            140               125
+ 2019 Spring          3000      1750       700                  88                        83                   250                185            145               120
+ 2019   Fall          3000      1750       700                  88                        83                   250                185            145               120
+
+Tipos de dato:
+Year                         int64
+Term                        object
+Applications                 int64
+Admitted                     int64
+Enrolled                     int64
+Retention Rate (%)           int64
+Student Satisfaction (%)     int64
+Engineering Enrolled         int64
+Business Enrolled            int64
+Arts Enrolled                int64
+Science Enrolled             int64
+dtype: object
+
+Descripción estadística:
+           Year    Term  Applications  Admitted  Enrolled  Retention Rate (%)  Student Satisfaction (%)  Engineering Enrolled  Business Enrolled  Arts Enrolled  Science Enrolled
+count     20.00      20         20.00     20.00      20.0               20.00                     20.00                 20.00              20.00          20.00             20.00
+unique      NaN       2           NaN       NaN       NaN                 NaN                       NaN                   NaN                NaN            NaN               NaN
+top         NaN  Spring           NaN       NaN       NaN                 NaN                       NaN                   NaN                NaN            NaN               NaN
+freq        NaN      10           NaN       NaN       NaN                 NaN                       NaN                   NaN                NaN            NaN               NaN
+mean    2019.50     NaN       2970.00   1755.00     699.0               87.10                     82.60                248.00             184.50         146.50            120.00
+std        2.95     NaN        322.16    191.19      62.9                1.62                      3.12                 31.56              22.76          15.57              8.27
+min     2015.00     NaN       2500.00   1500.00     600.0               85.00                     78.00                200.00             150.00         125.00            100.00
+25%     2017.00     NaN       2700.00   1600.00     650.0               86.00                     80.00                225.00             165.00         135.00            115.00
+50%     2019.50     NaN       2950.00   1725.00     695.0               87.00                     82.50                245.00             182.50         142.50            122.50
+75%     2022.00     NaN       3250.00   1900.00     750.0               88.00                     85.00                275.00             200.00         160.00            125.00
+max     2024.00     NaN       3500.00   2100.00     800.0               90.00                     88.00                300.00             225.00         175.00            130.00

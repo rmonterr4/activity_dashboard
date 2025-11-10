@@ -1,0 +1,13 @@
+Columnas detectadas y explicación (contexto universitario):
+
+- Year: Año académico (ej. 2015).
+- Term: Periodo académico: Spring o Fall.
+- Applications: Número de solicitudes recibidas ese año/periodo.
+- Admitted: Número de estudiantes admitidos.
+- Enrolled: Número de estudiantes que se matricularon.
+- Retention Rate (%): Porcentaje de retención (estudiantes que continúan).
+- Student Satisfaction (%): Puntuación promedio de satisfacción estudiantil (0-100).
+- Engineering Enrolled: Número de matriculados en Ingeniería.
+- Business Enrolled: Número de matriculados en Negocios.
+- Arts Enrolled: Número de matriculados en Artes.
+- Science Enrolled: Número de matriculados en Ciencias.
